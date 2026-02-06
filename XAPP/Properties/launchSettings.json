@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "XAPP (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "XAPP (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
